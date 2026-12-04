@@ -6,11 +6,26 @@ Complete matching game done with native support in mind. Built with Quasar and c
 
 Visit official game at: [Memory Match Game](https://jaimegonzalezjr.com/games/memory/).
 
+<!-- original-version -->
+## Original version
+
+<img src="src/assets/ss1.png" alt="Original Memory interface" width="320" />
+
+Earlier screenshots are preserved here; current screenshots remain below.
+
+<details>
+<summary>More original screenshots</summary>
+
+<img src="src/assets/ss2.png" alt="Original Memory screenshot 2" width="320" />
+
+</details>
+<!-- /original-version -->
+
 ## Built With
 * Quasar (Front-End/Styling)
 * Strapi Headless CMS (Back-End)
 
-## Screenshots
+## Current screenshots
 
 ![Desktop game with matched pairs, a revealed card, and game statistics](docs/screenshots/desktop.png)
 

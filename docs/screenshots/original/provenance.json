@@ -1,0 +1,15 @@
+{
+  "sourceRevision": "149ec2791f9a84809c60a9c9f37f403730de804c",
+  "files": [
+    {
+      "sourcePath": "src/assets/ss1.png",
+      "path": "src/assets/ss1.png",
+      "sha256": "4cf83284e2f189781e9179b4305e266d16b21bebd45646e4894c40e7664b0917"
+    },
+    {
+      "sourcePath": "src/assets/ss2.png",
+      "path": "src/assets/ss2.png",
+      "sha256": "00fa87d9f64c69bd2ad2f20a4d3d974a90545b070e8327afa2c5e249b1a8082d"
+    }
+  ]
+}
