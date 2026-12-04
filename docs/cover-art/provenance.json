@@ -1,0 +1,12 @@
+{
+  "kind": "AI-assisted project cover artwork, not a gameplay or application screenshot",
+  "approved": "Owner approved in conversation on 2026-12-04",
+  "current": {
+    "path": "cover.png",
+    "sha256": "99a5297d374ceaabdeda2026786cb98c30c7652b4d8ca3702dd770712166c0a7"
+  },
+  "original": {
+    "path": "original-cover.webp",
+    "sha256": "d936d425a03b85781f2cfaa09a7646ec2b082c46ad2d93887d56dbcf4a5ceb44"
+  }
+}
